@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hanna-square-exponent-integrality",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hanna-square-exponent-integrality",
-  "site_url": "https://papers.trureturing.org/hanna-square-exponent-integrality/",
   "doi": "10.5281/zenodo.24484628",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hanna-square-exponent-integrality",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hanna-square-exponent-integrality/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hanna-square-exponent-integrality"
 }
